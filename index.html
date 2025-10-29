@@ -236,7 +236,7 @@
       display: block;
     }
 
-    .def {
+    .definition {
       font-size: 0.9375rem;
       color: var(--text-light);
       margin-bottom: 0.5rem;
@@ -328,31 +328,2815 @@
 
   <script>
     const data = {
-      "A": [
-        { word: "abash", def: "to embarrass or make ashamed", ex: "Her mistakes didn't abash her confidence." },
-        { word: "abate", def: "to lessen in intensity or amount", ex: "The storm began to abate after midnight." },
-        { word: "aberration", def: "a departure from what is normal or expected", ex: "The sudden cold weather was an aberration for July." },
-        { word: "abhor", def: "to regard with disgust or hatred", ex: "She abhors violence of any kind." },
-        { word: "abscond", def: "to leave hurriedly and secretly", ex: "The thief absconded with the jewels." }
-      ],
-      "B": [
-        { word: "benevolent", def: "well-meaning and kindly", ex: "A benevolent smile spread across her face." },
-        { word: "berate", def: "to scold or criticize angrily", ex: "The coach berated the team for their poor performance." },
-        { word: "bewilder", def: "to confuse or puzzle completely", ex: "The complex instructions bewildered the students." }
-      ],
-      "C": [
-        { word: "cacophony", def: "a harsh, discordant mixture of sounds", ex: "The cacophony of car horns filled the city streets." },
-        { word: "candor", def: "the quality of being open and honest", ex: "I appreciate your candor in this matter." },
-        { word: "capitulate", def: "to surrender or give in", ex: "The army refused to capitulate to enemy forces." }
-      ],
-      "D": [
-        { word: "dearth", def: "a scarcity or lack of something", ex: "There was a dearth of fresh water during the drought." },
-        { word: "debacle", def: "a sudden and complete failure", ex: "The product launch was a complete debacle." }
-      ],
-      "E": [
-        { word: "ebullient", def: "cheerful and full of energy", ex: "She was ebullient after receiving the good news." },
-        { word: "eccentric", def: "unconventional and slightly strange", ex: "The eccentric professor wore mismatched socks daily." }
-      ]
+     {
+  "A": [
+    {
+      "word": "abash",
+      "definition": "to embarrass or make ashamed",
+      "example": "The public criticism served to abash the young speaker."
+    },
+    {
+      "word": "abate",
+      "definition": "to reduce in intensity or amount; to subside",
+      "example": "The storm began to abate after several hours."
+    },
+    {
+      "word": "abdicate",
+      "definition": "to give up or renounce a position of power or responsibility",
+      "example": "The king chose to abdicate the throne rather than face scandal."
+    },
+    {
+      "word": "aberration",
+      "definition": "a deviation from what is normal or expected",
+      "example": "The cold weather in July was an aberration for this region."
+    },
+    {
+      "word": "abhor",
+      "definition": "to hate or detest intensely",
+      "example": "She abhors violence in any form."
+    },
+    {
+      "word": "abject",
+      "definition": "extremely bad, unpleasant, or degrading; without hope or dignity",
+      "example": "They lived in abject poverty with no prospects for improvement."
+    },
+    {
+      "word": "abnegate",
+      "definition": "to deny oneself something; to renounce or reject",
+      "example": "He abnegated his claim to the inheritance for moral reasons."
+    },
+    {
+      "word": "abortive",
+      "definition": "unsuccessful; failing to achieve the intended result",
+      "example": "After several abortive attempts, they finally succeeded."
+    },
+    {
+      "word": "abridge",
+      "definition": "to shorten or condense a text while retaining the essence",
+      "example": "The editor decided to abridge the novel for young readers."
+    },
+    {
+      "word": "absolute",
+      "definition": "complete; total; not qualified or limited",
+      "example": "The dictator ruled with absolute power."
+    },
+    {
+      "word": "abstinent",
+      "definition": "refraining from indulging in something, especially alcohol",
+      "example": "He remained abstinent from alcohol for health reasons."
+    },
+    {
+      "word": "abstract",
+      "definition": "existing in thought or as an idea but not having physical existence; theoretical",
+      "example": "Justice is an abstract concept that varies across cultures."
+    },
+    {
+      "word": "abstruse",
+      "definition": "difficult to understand; obscure or profound",
+      "example": "The philosopher's abstruse theories confused most readers."
+    },
+    {
+      "word": "abysmal",
+      "definition": "extremely bad or appalling; bottomless",
+      "example": "The team's performance was abysmal this season."
+    },
+    {
+      "word": "accolade",
+      "definition": "an award or expression of praise",
+      "example": "She received many accolades for her groundbreaking research."
+    },
+    {
+      "word": "accost",
+      "definition": "to approach and address boldly or aggressively",
+      "example": "The stranger accosted him on the street asking for money."
+    },
+    {
+      "word": "acerbic",
+      "definition": "sharp and harsh in tone or manner; bitter",
+      "example": "His acerbic wit often offended those around him."
+    },
+    {
+      "word": "acquiesce",
+      "definition": "to accept or comply passively without protest",
+      "example": "She acquiesced to their demands despite her reservations."
+    },
+    {
+      "word": "acrid",
+      "definition": "having an unpleasantly strong or bitter smell or taste",
+      "example": "The acrid smell of smoke filled the room."
+    },
+    {
+      "word": "acrimonious",
+      "definition": "angry and bitter in tone or manner",
+      "example": "Their divorce proceedings became increasingly acrimonious."
+    },
+    {
+      "word": "acumen",
+      "definition": "the ability to make good judgments and quick decisions",
+      "example": "Her business acumen helped the company thrive."
+    },
+    {
+      "word": "acute",
+      "definition": "sharp or severe; having keen perception or insight",
+      "example": "She experienced acute pain in her shoulder."
+    },
+    {
+      "word": "adage",
+      "definition": "a traditional saying expressing a common truth or piece of advice",
+      "example": "As the old adage goes, 'Actions speak louder than words.'"
+    },
+    {
+      "word": "adamant",
+      "definition": "refusing to change one's mind; unyielding",
+      "example": "He was adamant about not attending the meeting."
+    },
+    {
+      "word": "address",
+      "definition": "to speak to; to deal with or discuss",
+      "example": "The mayor will address the crowd at noon."
+    },
+    {
+      "word": "adherent",
+      "definition": "a supporter or follower of a particular person, idea, or set of beliefs",
+      "example": "She is a devoted adherent of environmental causes."
+    },
+    {
+      "word": "adroit",
+      "definition": "clever or skillful, especially in handling difficult situations",
+      "example": "His adroit handling of the crisis impressed everyone."
+    },
+    {
+      "word": "adulation",
+      "definition": "excessive admiration or praise",
+      "example": "The celebrity basked in the adulation of her fans."
+    },
+    {
+      "word": "adulterate",
+      "definition": "to make something impure by adding inferior or unsuitable substances",
+      "example": "The company was fined for adulterating its products."
+    },
+    {
+      "word": "adverse",
+      "definition": "unfavorable; harmful or preventing success",
+      "example": "Adverse weather conditions delayed the flight."
+    },
+    {
+      "word": "aesthetic",
+      "definition": "concerned with beauty or the appreciation of beauty",
+      "example": "The building has great aesthetic appeal."
+    },
+    {
+      "word": "affable",
+      "definition": "friendly, good-natured, and easy to talk to",
+      "example": "His affable manner made him popular with colleagues."
+    },
+    {
+      "word": "affectation",
+      "definition": "artificial behavior or speech designed to impress others",
+      "example": "Her British accent was merely an affectation."
+    },
+    {
+      "word": "affinity",
+      "definition": "a natural liking for or attraction to something; similarity",
+      "example": "She has an affinity for classical music."
+    },
+    {
+      "word": "affluent",
+      "definition": "wealthy; having a great deal of money",
+      "example": "They live in an affluent neighborhood."
+    },
+    {
+      "word": "agenda",
+      "definition": "a list of items to be discussed at a meeting; an underlying plan",
+      "example": "The committee reviewed the agenda before the meeting."
+    },
+    {
+      "word": "agrarian",
+      "definition": "relating to agriculture or farming",
+      "example": "The country has a largely agrarian economy."
+    },
+    {
+      "word": "aggregate",
+      "definition": "a total formed by combining several elements; collective",
+      "example": "The aggregate cost exceeded our budget."
+    },
+    {
+      "word": "agnostic",
+      "definition": "a person who believes that the existence of God cannot be known or proven",
+      "example": "As an agnostic, he neither believes nor disbelieves in God."
+    },
+    {
+      "word": "alacrity",
+      "definition": "brisk and cheerful readiness or willingness",
+      "example": "She accepted the invitation with alacrity."
+    },
+    {
+      "word": "allege",
+      "definition": "to claim or assert something without proof",
+      "example": "The report alleges widespread corruption in the department."
+    },
+    {
+      "word": "alleviate",
+      "definition": "to make something less severe or more bearable",
+      "example": "The medication helped alleviate her pain."
+    },
+    {
+      "word": "allocate",
+      "definition": "to distribute or assign resources for a specific purpose",
+      "example": "The budget allocates funds for education and healthcare."
+    },
+    {
+      "word": "alloy",
+      "definition": "a metal made by combining two or more metallic elements",
+      "example": "Bronze is an alloy of copper and tin."
+    },
+    {
+      "word": "allusion",
+      "definition": "an indirect reference to something",
+      "example": "The poem contains several allusions to Greek mythology."
+    },
+    {
+      "word": "aloof",
+      "definition": "distant and cold in manner; not friendly or interested",
+      "example": "He remained aloof from office politics."
+    },
+    {
+      "word": "altruism",
+      "definition": "unselfish concern for the welfare of others",
+      "example": "Her altruism led her to volunteer at the homeless shelter."
+    },
+    {
+      "word": "ambience",
+      "definition": "the atmosphere or mood of a particular place",
+      "example": "The restaurant has a romantic ambience."
+    },
+    {
+      "word": "ambiguous",
+      "definition": "having more than one possible meaning; unclear",
+      "example": "His ambiguous statement left everyone confused."
+    },
+    {
+      "word": "ambivalent",
+      "definition": "having mixed feelings or contradictory attitudes about something",
+      "example": "She felt ambivalent about accepting the job offer."
+    },
+    {
+      "word": "ameliorate",
+      "definition": "to make something better or improve a bad situation",
+      "example": "New policies were introduced to ameliorate working conditions."
+    },
+    {
+      "word": "amenable",
+      "definition": "open and responsive to suggestion; easily persuaded",
+      "example": "He was amenable to changing the meeting time."
+    },
+    {
+      "word": "amenity",
+      "definition": "a desirable or useful feature that makes a place pleasant or comfortable",
+      "example": "The hotel offers many amenities including a pool and gym."
+    },
+    {
+      "word": "amiable",
+      "definition": "friendly and pleasant in manner",
+      "example": "She has an amiable personality that puts people at ease."
+    },
+    {
+      "word": "amnesty",
+      "definition": "an official pardon for people convicted of political offenses",
+      "example": "The government granted amnesty to political prisoners."
+    },
+    {
+      "word": "amorous",
+      "definition": "showing or expressing romantic or sexual love",
+      "example": "He gave her an amorous glance across the room."
+    },
+    {
+      "word": "amorphous",
+      "definition": "lacking a clear shape or form; vague",
+      "example": "The plan was still in an amorphous state."
+    },
+    {
+      "word": "anachronism",
+      "definition": "something that is out of its proper time period",
+      "example": "A cell phone in a historical film would be an anachronism."
+    },
+    {
+      "word": "analogy",
+      "definition": "a comparison between two things to show how they are similar",
+      "example": "He used the analogy of a heart as a pump to explain circulation."
+    },
+    {
+      "word": "anecdote",
+      "definition": "a short, amusing or interesting story about a real incident or person",
+      "example": "She shared an anecdote about her childhood."
+    },
+    {
+      "word": "anguish",
+      "definition": "severe mental or physical pain or suffering",
+      "example": "The parents waited in anguish for news of their child."
+    },
+    {
+      "word": "animosity",
+      "definition": "strong hostility or hatred",
+      "example": "There was deep animosity between the rival teams."
+    },
+    {
+      "word": "anomaly",
+      "definition": "something that deviates from what is standard or expected",
+      "example": "The test results showed an anomaly that required further investigation."
+    },
+    {
+      "word": "antecedent",
+      "definition": "a thing or event that existed before or logically precedes another",
+      "example": "These economic problems had their antecedent in the previous decade."
+    },
+    {
+      "word": "antipathy",
+      "definition": "a deep-seated feeling of dislike or aversion",
+      "example": "She felt a strong antipathy toward dishonest people."
+    },
+    {
+      "word": "antithesis",
+      "definition": "the direct opposite of something",
+      "example": "His lifestyle was the antithesis of luxury."
+    },
+    {
+      "word": "apartheid",
+      "definition": "a policy of racial segregation formerly practiced in South Africa",
+      "example": "Nelson Mandela fought against apartheid for decades."
+    },
+    {
+      "word": "apathy",
+      "definition": "lack of interest, enthusiasm, or concern",
+      "example": "Voter apathy led to a low turnout in the election."
+    },
+    {
+      "word": "aphorism",
+      "definition": "a concise saying expressing a general truth or principle",
+      "example": "'Time is money' is a well-known aphorism."
+    },
+    {
+      "word": "apocalypse",
+      "definition": "the complete destruction of the world; a catastrophic event",
+      "example": "Many ancient texts predict an apocalypse at the end of time."
+    },
+    {
+      "word": "apocryphal",
+      "definition": "of doubtful authenticity; widely circulated but unlikely to be true",
+      "example": "The story about his heroism is probably apocryphal."
+    },
+    {
+      "word": "apotheosis",
+      "definition": "the highest point of development; elevation to divine status",
+      "example": "His final performance was the apotheosis of his career."
+    },
+    {
+      "word": "appreciate",
+      "definition": "to recognize the value or quality of something; to be grateful for",
+      "example": "I appreciate your help with this project."
+    },
+    {
+      "word": "aptitude",
+      "definition": "a natural ability or talent for something",
+      "example": "She has a strong aptitude for mathematics."
+    },
+    {
+      "word": "arbitrary",
+      "definition": "based on random choice rather than reason or system",
+      "example": "The decision seemed arbitrary and unfair."
+    },
+    {
+      "word": "arcane",
+      "definition": "mysterious and known only by a few people; obscure",
+      "example": "The professor specialized in arcane medieval texts."
+    },
+    {
+      "word": "archaic",
+      "definition": "very old or old-fashioned; no longer in common use",
+      "example": "The document was written in archaic language."
+    },
+    {
+      "word": "archetype",
+      "definition": "a perfect or typical example of something; an original model",
+      "example": "Superman is the archetype of the superhero."
+    },
+    {
+      "word": "ardent",
+      "definition": "enthusiastic or passionate",
+      "example": "She is an ardent supporter of environmental causes."
+    },
+    {
+      "word": "arduous",
+      "definition": "involving great effort and difficulty; strenuous",
+      "example": "The climb to the summit was long and arduous."
+    },
+    {
+      "word": "aristocratic",
+      "definition": "belonging to or characteristic of the aristocracy; noble",
+      "example": "She had aristocratic features and impeccable manners."
+    },
+    {
+      "word": "artful",
+      "definition": "clever or skillful, especially in a crafty way",
+      "example": "His artful negotiation secured a better deal."
+    },
+    {
+      "word": "artifice",
+      "definition": "clever or cunning devices or expedients; trickery",
+      "example": "Through artifice, he managed to avoid responsibility."
+    },
+    {
+      "word": "astute",
+      "definition": "having or showing sharp judgment and perception",
+      "example": "Her astute observations helped solve the mystery."
+    },
+    {
+      "word": "attrition",
+      "definition": "gradual reduction in strength or numbers through sustained pressure",
+      "example": "The company lost staff through attrition rather than layoffs."
+    },
+    {
+      "word": "audacity",
+      "definition": "bold, daring behavior, often with a hint of impudence",
+      "example": "He had the audacity to ask for a raise after being late every day."
+    },
+    {
+      "word": "autocratic",
+      "definition": "relating to a ruler with absolute power; domineering",
+      "example": "His autocratic management style alienated the staff."
+    },
+    {
+      "word": "avarice",
+      "definition": "extreme greed for wealth or material gain",
+      "example": "His avarice led him to commit fraud."
+    },
+    {
+      "word": "avow",
+      "definition": "to assert or confess openly and boldly",
+      "example": "She avowed her commitment to the cause."
+    },
+    {
+      "word": "avuncular",
+      "definition": "kind and friendly like an uncle",
+      "example": "His avuncular manner made students feel comfortable."
+    },
+    {
+      "word": "awry",
+      "definition": "away from the appropriate or expected course; amiss",
+      "example": "Their carefully laid plans went awry."
+    }
+  ],
+  "B": [
+    {
+      "word": "banal",
+      "definition": "lacking originality; boring and predictable",
+      "example": "The movie's plot was disappointingly banal."
+    },
+    {
+      "word": "bane",
+      "definition": "a source of persistent annoyance or harm",
+      "example": "Spam email is the bane of modern communication."
+    },
+    {
+      "word": "bastion",
+      "definition": "a stronghold or fortified place; a defender of a cause",
+      "example": "The university remains a bastion of free speech."
+    },
+    {
+      "word": "beget",
+      "definition": "to father; to cause or bring about",
+      "example": "Violence begets more violence."
+    },
+    {
+      "word": "belabor",
+      "definition": "to discuss or work on something excessively",
+      "example": "There's no need to belabor the point—we understand."
+    },
+    {
+      "word": "beleaguer",
+      "definition": "to harass or beset with difficulties; to surround",
+      "example": "The beleaguered city finally surrendered."
+    },
+    {
+      "word": "belie",
+      "definition": "to give a false impression of; to contradict",
+      "example": "His calm demeanor belied his inner anxiety."
+    },
+    {
+      "word": "belittle",
+      "definition": "to make someone or something seem less impressive or important",
+      "example": "She constantly belittled his achievements."
+    },
+    {
+      "word": "belligerent",
+      "definition": "hostile and aggressive; engaged in warfare",
+      "example": "His belligerent attitude made negotiation impossible."
+    },
+    {
+      "word": "bemused",
+      "definition": "confused or bewildered; lost in thought",
+      "example": "She looked bemused by the unexpected question."
+    },
+    {
+      "word": "benevolent",
+      "definition": "well-meaning and kindly; generous",
+      "example": "The benevolent donor gave millions to charity."
+    },
+    {
+      "word": "benign",
+      "definition": "gentle and kind; not harmful (especially of a disease)",
+      "example": "The tumor was benign and easily removed."
+    },
+    {
+      "word": "bequest",
+      "definition": "something left to someone in a will; a legacy",
+      "example": "She received a substantial bequest from her aunt."
+    },
+    {
+      "word": "bereft",
+      "definition": "deprived of or lacking something; grieving",
+      "example": "Bereft of hope, he gave up the search."
+    },
+    {
+      "word": "beset",
+      "definition": "to trouble or harass persistently; to surround",
+      "example": "The project was beset by delays and budget problems."
+    },
+    {
+      "word": "blasphemy",
+      "definition": "irreverent speech or action concerning God or sacred things",
+      "example": "In some cultures, such statements are considered blasphemy."
+    },
+    {
+      "word": "blatant",
+      "definition": "done openly and without shame; completely obvious",
+      "example": "The error was a blatant oversight."
+    },
+    {
+      "word": "blight",
+      "definition": "a plant disease; something that spoils or damages",
+      "example": "Urban blight affected many neighborhoods in the city."
+    },
+    {
+      "word": "blithe",
+      "definition": "showing a casual and cheerful indifference; carefree",
+      "example": "She showed a blithe disregard for the rules."
+    },
+    {
+      "word": "bourgeois",
+      "definition": "relating to the middle class; conventional and materialistic",
+      "example": "They rejected bourgeois values in favor of artistic freedom."
+    },
+    {
+      "word": "bovine",
+      "definition": "relating to cattle; dull and slow-moving",
+      "example": "His bovine expression suggested he wasn't listening."
+    },
+    {
+      "word": "brevity",
+      "definition": "conciseness; shortness of time or duration",
+      "example": "The brevity of his speech was appreciated by all."
+    },
+    {
+      "word": "broach",
+      "definition": "to bring up a subject for discussion",
+      "example": "She was afraid to broach the topic of salary."
+    },
+    {
+      "word": "bucolic",
+      "definition": "relating to pleasant aspects of the countryside; pastoral",
+      "example": "They enjoyed the bucolic scenery of rural Vermont."
+    },
+    {
+      "word": "bureaucracy",
+      "definition": "a system of administration with complex rules and procedures",
+      "example": "Navigating government bureaucracy can be frustrating."
+    },
+    {
+      "word": "burgeon",
+      "definition": "to grow or develop rapidly; to flourish",
+      "example": "The company's business began to burgeon in the new market."
+    },
+    {
+      "word": "burlesque",
+      "definition": "a humorous imitation or parody; theatrical entertainment with comedy and striptease",
+      "example": "The play was a burlesque of political life."
+    }
+  ],
+  "C": [
+    {
+      "word": "cacophony",
+      "definition": "a harsh, discordant mixture of sounds",
+      "example": "The cacophony of car horns filled the city streets."
+    },
+    {
+      "word": "cadence",
+      "definition": "the rhythm or flow of sound, especially in speech or music",
+      "example": "The poem has a beautiful cadence when read aloud."
+    },
+    {
+      "word": "cajole",
+      "definition": "to persuade someone through flattery or gentle urging",
+      "example": "She cajoled him into helping with the project."
+    },
+    {
+      "word": "callow",
+      "definition": "young and inexperienced; immature",
+      "example": "The callow youth lacked the wisdom of his elders."
+    },
+    {
+      "word": "candor",
+      "definition": "honesty and frankness in expression",
+      "example": "I appreciate your candor in this difficult situation."
+    },
+    {
+      "word": "capitalism",
+      "definition": "an economic system based on private ownership and free markets",
+      "example": "Capitalism encourages competition and entrepreneurship."
+    },
+    {
+      "word": "capitulate",
+      "definition": "to surrender or give in to an opponent",
+      "example": "After hours of negotiation, they finally capitulated."
+    },
+    {
+      "word": "capricious",
+      "definition": "given to sudden changes of mood or behavior; unpredictable",
+      "example": "The capricious weather made planning difficult."
+    },
+    {
+      "word": "caricature",
+      "definition": "an exaggerated portrayal that emphasizes certain features for comic effect",
+      "example": "The political cartoon was a caricature of the president."
+    },
+    {
+      "word": "castigate",
+      "definition": "to criticize or punish severely",
+      "example": "The editorial castigated the government's handling of the crisis."
+    },
+    {
+      "word": "categorical",
+      "definition": "absolute; without qualification or exception",
+      "example": "She gave a categorical denial of the accusations."
+    },
+    {
+      "word": "catharsis",
+      "definition": "the process of releasing strong emotions, providing relief",
+      "example": "Writing in her journal provided catharsis after the tragedy."
+    },
+    {
+      "word": "catholic",
+      "definition": "universal or all-embracing; broad in sympathies or understanding",
+      "example": "She has catholic tastes in music, enjoying everything from jazz to opera."
+    },
+    {
+      "word": "caustic",
+      "definition": "corrosive; capable of burning; severely critical or sarcastic",
+      "example": "His caustic remarks hurt her feelings."
+    },
+    {
+      "word": "celibacy",
+      "definition": "the state of abstaining from marriage and sexual relations",
+      "example": "Priests in the Catholic Church practice celibacy."
+    },
+    {
+      "word": "censure",
+      "definition": "to express severe disapproval; formal condemnation",
+      "example": "The senator was censured for his unethical behavior."
+    },
+    {
+      "word": "chagrin",
+      "definition": "distress or embarrassment caused by failure or disappointment",
+      "example": "Much to his chagrin, he lost the competition."
+    },
+    {
+      "word": "charlatan",
+      "definition": "a person who falsely claims to have special knowledge or skills; a fraud",
+      "example": "The supposed doctor turned out to be a charlatan."
+    },
+    {
+      "word": "chasm",
+      "definition": "a deep fissure or gorge; a profound division or difference",
+      "example": "There was a chasm between their political views."
+    },
+    {
+      "word": "chastise",
+      "definition": "to rebuke or reprimand severely",
+      "example": "The teacher chastised the students for their misbehavior."
+    },
+    {
+      "word": "chimera",
+      "definition": "an unrealistic or foolish fantasy; an illusion",
+      "example": "His dream of instant wealth was merely a chimera."
+    },
+    {
+      "word": "choleric",
+      "definition": "bad-tempered or irritable; quick to anger",
+      "example": "His choleric disposition made him difficult to work with."
+    },
+    {
+      "word": "chronic",
+      "definition": "persisting for a long time; constantly recurring",
+      "example": "She suffers from chronic back pain."
+    },
+    {
+      "word": "chronicle",
+      "definition": "a factual written account of events in chronological order",
+      "example": "The book is a chronicle of the war years."
+    },
+    {
+      "word": "circuitous",
+      "definition": "taking a roundabout or indirect route; not straightforward",
+      "example": "We took a circuitous path to avoid traffic."
+    },
+    {
+      "word": "circumlocution",
+      "definition": "the use of many words where fewer would do; evasive speech",
+      "example": "His answer was full of circumlocution and avoided the real issue."
+    },
+    {
+      "word": "circumscribe",
+      "definition": "to restrict or limit; to draw a line around",
+      "example": "Budget constraints circumscribed our options."
+    },
+    {
+      "word": "circumspect",
+      "definition": "cautious and prudent; wary of risks",
+      "example": "He was circumspect in his dealings with strangers."
+    },
+    {
+      "word": "circumvent",
+      "definition": "to find a way around an obstacle; to evade",
+      "example": "They tried to circumvent the regulations."
+    },
+    {
+      "word": "clandestine",
+      "definition": "kept secret or done secretively, especially for illicit purposes",
+      "example": "The agents held a clandestine meeting at midnight."
+    },
+    {
+      "word": "clemency",
+      "definition": "mercy or leniency, especially toward someone being punished",
+      "example": "The governor granted clemency to the prisoner."
+    },
+    {
+      "word": "cliche",
+      "definition": "an overused phrase or expression that has lost its original impact",
+      "example": "'Time will tell' is a common cliche."
+    },
+    {
+      "word": "clique",
+      "definition": "a small, exclusive group of people with shared interests",
+      "example": "She felt excluded by the popular clique at school."
+    },
+    {
+      "word": "coalesce",
+      "definition": "to come together to form one mass or whole",
+      "example": "The various groups coalesced into a unified movement."
+    },
+    {
+      "word": "coerce",
+      "definition": "to persuade by force or threats",
+      "example": "They tried to coerce him into signing the document."
+    },
+    {
+      "word": "cogent",
+      "definition": "clear, logical, and convincing",
+      "example": "She presented a cogent argument for the proposal."
+    },
+    {
+      "word": "cognitive",
+      "definition": "relating to mental processes of perception, reasoning, and memory",
+      "example": "Age can affect cognitive abilities."
+    },
+    {
+      "word": "cognizant",
+      "definition": "aware or having knowledge of something",
+      "example": "We are cognizant of the risks involved."
+    },
+    {
+      "word": "coherent",
+      "definition": "logical and consistent; clear and intelligible",
+      "example": "His explanation was coherent and easy to follow."
+    },
+    {
+      "word": "colloquial",
+      "definition": "used in ordinary or familiar conversation; informal",
+      "example": "The essay was too colloquial for an academic paper."
+    },
+    {
+      "word": "collusion",
+      "definition": "secret cooperation for deceitful or fraudulent purposes",
+      "example": "The companies were accused of collusion to fix prices."
+    },
+    {
+      "word": "commensurate",
+      "definition": "corresponding in size or degree; proportionate",
+      "example": "The salary is commensurate with experience."
+    },
+    {
+      "word": "complacent",
+      "definition": "showing smug self-satisfaction; uncritically satisfied",
+      "example": "We must not become complacent about security."
+    },
+    {
+      "word": "comprehensive",
+      "definition": "complete and including everything; thorough",
+      "example": "The report provides a comprehensive analysis of the issue."
+    },
+    {
+      "word": "conciliatory",
+      "definition": "intended to appease or pacify; making peace",
+      "example": "He took a conciliatory approach to resolve the dispute."
+    },
+    {
+      "word": "concord",
+      "definition": "agreement or harmony between people or groups",
+      "example": "The two nations reached a state of concord."
+    },
+    {
+      "word": "condescend",
+      "definition": "to behave as if one is superior; to stoop to someone else's level patronizingly",
+      "example": "She refused to condescend to his level during the argument."
+    },
+    {
+      "word": "condone",
+      "definition": "to accept or overlook behavior that is considered wrong",
+      "example": "The school will not condone bullying in any form."
+    },
+    {
+      "word": "conducive",
+      "definition": "making something likely or possible; contributing to",
+      "example": "A quiet environment is conducive to studying."
+    },
+    {
+      "word": "confluence",
+      "definition": "the junction of two rivers; a coming together of people or things",
+      "example": "The city is located at the confluence of two major rivers."
+    },
+    {
+      "word": "congenial",
+      "definition": "pleasant and agreeable; suited to one's taste or nature",
+      "example": "She found the work environment very congenial."
+    },
+    {
+      "word": "conjecture",
+      "definition": "an opinion or conclusion based on incomplete information; to guess",
+      "example": "Without evidence, we can only conjecture about what happened."
+    },
+    {
+      "word": "conjure",
+      "definition": "to make something appear by magic; to call upon or evoke",
+      "example": "The magician conjured a rabbit from his hat."
+    },
+    {
+      "word": "connoisseur",
+      "definition": "an expert judge in matters of taste, especially in art or fine food",
+      "example": "He is a connoisseur of fine wines."
+    },
+    {
+      "word": "consecrate",
+      "definition": "to make or declare something sacred; to dedicate solemnly",
+      "example": "The bishop consecrated the new church."
+    },
+    {
+      "word": "consensus",
+      "definition": "general agreement among a group",
+      "example": "The committee reached a consensus on the issue."
+    },
+    {
+      "word": "consonant",
+      "definition": "in agreement or harmony with; consistent",
+      "example": "Her actions were consonant with her stated beliefs."
+    },
+    {
+      "word": "construe",
+      "definition": "to interpret or understand in a particular way",
+      "example": "His silence was construed as agreement."
+    },
+    {
+      "word": "consummate",
+      "definition": "perfect or complete; highly skilled",
+      "example": "She is a consummate professional in her field."
+    },
+    {
+      "word": "contentious",
+      "definition": "causing or likely to cause controversy or disagreement",
+      "example": "The proposal raised several contentious issues."
+    },
+    {
+      "word": "contiguous",
+      "definition": "sharing a common border; touching or adjacent",
+      "example": "The 48 contiguous states exclude Alaska and Hawaii."
+    },
+    {
+      "word": "contingent",
+      "definition": "dependent on something uncertain; conditional",
+      "example": "Our plans are contingent on the weather."
+    },
+    {
+      "word": "contrite",
+      "definition": "feeling or expressing remorse or penitence",
+      "example": "He gave a contrite apology for his mistake."
+    },
+    {
+      "word": "contrived",
+      "definition": "deliberately created rather than natural; artificial",
+      "example": "The plot twist felt contrived and unconvincing."
+    },
+    {
+      "word": "convivial",
+      "definition": "friendly, lively, and enjoying good company",
+      "example": "The dinner party had a convivial atmosphere."
+    },
+    {
+      "word": "copious",
+      "definition": "abundant in supply or quantity; plentiful",
+      "example": "She took copious notes during the lecture."
+    },
+    {
+      "word": "corollary",
+      "definition": "a natural consequence or result; something that follows logically",
+      "example": "Increased sales are a corollary of good advertising."
+    },
+    {
+      "word": "corroborate",
+      "definition": "to confirm or support with evidence",
+      "example": "The witness corroborated his testimony."
+    },
+    {
+      "word": "cosmopolitan",
+      "definition": "worldly and sophisticated; containing people from many countries",
+      "example": "New York is a cosmopolitan city."
+    },
+    {
+      "word": "countenance",
+      "definition": "a person's face or expression; to approve or tolerate",
+      "example": "I will not countenance such rude behavior."
+    },
+    {
+      "word": "coup",
+      "definition": "a sudden, violent, and illegal seizure of power; a notable success",
+      "example": "The military staged a coup against the government."
+    },
+    {
+      "word": "covenant",
+      "definition": "a formal agreement or promise; a contract",
+      "example": "They entered into a covenant to protect the land."
+    },
+    {
+      "word": "covert",
+      "definition": "secret or concealed; not openly shown",
+      "example": "The agents conducted a covert operation."
+    },
+    {
+      "word": "covet",
+      "definition": "to desire something belonging to another person",
+      "example": "She coveted her neighbor's beautiful garden."
+    },
+    {
+      "word": "credulous",
+      "definition": "too ready to believe things; gullible",
+      "example": "The credulous victim fell for the scam."
+    },
+    {
+      "word": "cryptic",
+      "definition": "having a hidden or obscure meaning; mysterious",
+      "example": "He left a cryptic message that no one could understand."
+    },
+    {
+      "word": "culinary",
+      "definition": "relating to cooking or the kitchen",
+      "example": "She has exceptional culinary skills."
+    },
+    {
+      "word": "culminate",
+      "definition": "to reach a climax or final stage",
+      "example": "The festival culminates in a spectacular fireworks display."
+    },
+    {
+      "word": "culpable",
+      "definition": "deserving blame or censure; guilty",
+      "example": "He was found culpable for the accident."
+    },
+    {
+      "word": "cursory",
+      "definition": "hasty and superficial; not thorough",
+      "example": "She gave the document only a cursory glance."
+    },
+    {
+      "word": "curtail",
+      "definition": "to reduce or limit; to cut short",
+      "example": "Budget cuts will curtail the program's activities."
+    },
+    {
+      "word": "cynic",
+      "definition": "a person who believes people are motivated by self-interest; a pessimist",
+      "example": "He's such a cynic that he distrusts everyone's motives."
+    },
+     {
+  "D": [
+    {
+      "word": "daunt",
+      "definition": "to intimidate or discourage",
+      "example": "The challenging task did not daunt her determination."
+    },
+    {
+      "word": "dearth",
+      "definition": "scarcity; lack or shortage of something",
+      "example": "There was a dearth of fresh water in the region."
+    },
+    {
+      "word": "debacle",
+      "definition": "a sudden and complete failure or disaster",
+      "example": "The product launch was a complete debacle."
+    },
+    {
+      "word": "debauchery",
+      "definition": "excessive indulgence in sensual pleasures",
+      "example": "The novel depicted the debauchery of the aristocracy."
+    },
+    {
+      "word": "debilitate",
+      "definition": "to weaken or make feeble",
+      "example": "The illness debilitated him for months."
+    },
+    {
+      "word": "decadent",
+      "definition": "characterized by moral or cultural decline",
+      "example": "The decadent lifestyle eventually led to their downfall."
+    },
+    {
+      "word": "decimate",
+      "definition": "to destroy or kill a large portion of something",
+      "example": "The disease decimated the population."
+    },
+    {
+      "word": "decorous",
+      "definition": "proper and dignified; in good taste",
+      "example": "She maintained a decorous demeanor at the formal dinner."
+    },
+    {
+      "word": "deference",
+      "definition": "respectful submission or courteous regard",
+      "example": "He showed deference to his elders by listening carefully."
+    },
+    {
+      "word": "degenerate",
+      "definition": "to deteriorate or decline in quality",
+      "example": "The discussion degenerated into an argument."
+    },
+    {
+      "word": "deleterious",
+      "definition": "harmful or damaging",
+      "example": "Smoking has deleterious effects on health."
+    },
+    {
+      "word": "delineate",
+      "definition": "to describe or portray precisely",
+      "example": "The report delineates the main issues clearly."
+    },
+    {
+      "word": "delude",
+      "definition": "to deceive or mislead",
+      "example": "Don't delude yourself into thinking it will be easy."
+    },
+    {
+      "word": "deluge",
+      "definition": "a severe flood or overwhelming quantity",
+      "example": "After the announcement, they received a deluge of emails."
+    },
+    {
+      "word": "demagogue",
+      "definition": "a political leader who appeals to popular prejudices",
+      "example": "The demagogue stirred up the crowd with inflammatory rhetoric."
+    },
+    {
+      "word": "denizen",
+      "definition": "an inhabitant or occupant of a place",
+      "example": "The denizens of the forest included deer and foxes."
+    },
+    {
+      "word": "depravity",
+      "definition": "moral corruption or wickedness",
+      "example": "The novel explores the depths of human depravity."
+    },
+    {
+      "word": "deride",
+      "definition": "to ridicule or mock",
+      "example": "Critics derided the film as pretentious."
+    },
+    {
+      "word": "derogatory",
+      "definition": "showing a critical or disrespectful attitude",
+      "example": "He made derogatory comments about her work."
+    },
+    {
+      "word": "desiccate",
+      "definition": "to dry out completely",
+      "example": "The heat desiccated the landscape."
+    },
+    {
+      "word": "despondent",
+      "definition": "in low spirits from loss of hope or courage",
+      "example": "She felt despondent after failing the exam."
+    },
+    {
+      "word": "despot",
+      "definition": "an absolute ruler with unlimited power",
+      "example": "The despot ruled the country with an iron fist."
+    },
+    {
+      "word": "destitute",
+      "definition": "extremely poor; lacking necessities",
+      "example": "The refugees were left destitute and homeless."
+    },
+    {
+      "word": "desultory",
+      "definition": "lacking purpose or consistency; random",
+      "example": "They had a desultory conversation while waiting."
+    },
+    {
+      "word": "dialectical",
+      "definition": "relating to logical discussion and reasoning",
+      "example": "The philosopher used a dialectical approach to the problem."
+    },
+    {
+      "word": "dictum",
+      "definition": "an authoritative pronouncement or saying",
+      "example": "The judge's dictum set a precedent for future cases."
+    },
+    {
+      "word": "didactic",
+      "definition": "intended to teach or instruct",
+      "example": "The didactic tone of the lecture made it tedious."
+    },
+    {
+      "word": "diffident",
+      "definition": "shy and lacking in self-confidence",
+      "example": "His diffident manner concealed his intelligence."
+    },
+    {
+      "word": "digress",
+      "definition": "to deviate from the main subject",
+      "example": "The speaker would often digress into personal anecdotes."
+    },
+    {
+      "word": "dilettante",
+      "definition": "a person with superficial knowledge or interest",
+      "example": "He was merely a dilettante, not a serious artist."
+    },
+    {
+      "word": "discern",
+      "definition": "to perceive or recognize clearly",
+      "example": "It was difficult to discern her true intentions."
+    },
+    {
+      "word": "discreet",
+      "definition": "careful and prudent in speech or action",
+      "example": "She made discreet inquiries about his background."
+    },
+    {
+      "word": "disdain",
+      "definition": "contempt or scorn",
+      "example": "He treated their suggestions with obvious disdain."
+    },
+    {
+      "word": "disinterested",
+      "definition": "impartial; not influenced by personal interest",
+      "example": "A judge must remain disinterested in the case."
+    },
+    {
+      "word": "disparage",
+      "definition": "to belittle or speak of in a derogatory manner",
+      "example": "Don't disparage his efforts; he did his best."
+    },
+    {
+      "word": "disparate",
+      "definition": "essentially different; distinct",
+      "example": "The study compared disparate populations."
+    },
+    {
+      "word": "dissipate",
+      "definition": "to scatter or disperse; to waste",
+      "example": "The morning fog began to dissipate."
+    },
+    {
+      "word": "dissolution",
+      "definition": "disintegration or decomposition",
+      "example": "The dissolution of the partnership was inevitable."
+    },
+    {
+      "word": "distend",
+      "definition": "to swell or expand from internal pressure",
+      "example": "His stomach was distended from overeating."
+    },
+    {
+      "word": "docile",
+      "definition": "easily taught or managed; obedient",
+      "example": "The docile puppy was easy to train."
+    },
+    {
+      "word": "doctrinaire",
+      "definition": "inflexibly committed to a doctrine or theory",
+      "example": "His doctrinaire approach left no room for compromise."
+    },
+    {
+      "word": "dubious",
+      "definition": "doubtful or questionable",
+      "example": "She gave him a dubious look."
+    },
+    {
+      "word": "duplicity",
+      "definition": "deceitfulness; double-dealing",
+      "example": "His duplicity was eventually exposed."
+    }
+  ],
+  "E": [
+    {
+      "word": "ebullient",
+      "definition": "cheerful and full of energy; enthusiastic",
+      "example": "Her ebullient personality brightened the room."
+    },
+    {
+      "word": "eccentric",
+      "definition": "unconventional or slightly strange",
+      "example": "The eccentric professor wore mismatched socks."
+    },
+    {
+      "word": "eclectic",
+      "definition": "selecting from various sources or styles",
+      "example": "Her eclectic taste in music ranged from jazz to rock."
+    },
+    {
+      "word": "edify",
+      "definition": "to instruct or enlighten morally or intellectually",
+      "example": "The documentary edified viewers about climate change."
+    },
+    {
+      "word": "efface",
+      "definition": "to erase or obliterate; to make inconspicuous",
+      "example": "Time had effaced the inscription on the stone."
+    },
+    {
+      "word": "effusion",
+      "definition": "an outpouring of emotion or substance",
+      "example": "His effusion of gratitude was deeply moving."
+    },
+    {
+      "word": "egalitarian",
+      "definition": "believing in equality for all people",
+      "example": "The egalitarian society had no class distinctions."
+    },
+    {
+      "word": "egocentric",
+      "definition": "self-centered; viewing everything in relation to oneself",
+      "example": "His egocentric behavior alienated his friends."
+    },
+    {
+      "word": "egregious",
+      "definition": "outstandingly bad; shocking",
+      "example": "The error was an egregious mistake."
+    },
+    {
+      "word": "elicit",
+      "definition": "to draw out or evoke a response",
+      "example": "The comedian's jokes elicited laughter from the audience."
+    },
+    {
+      "word": "elliptical",
+      "definition": "oval-shaped; deliberately obscure or ambiguous",
+      "example": "His elliptical remarks left everyone confused."
+    },
+    {
+      "word": "elusive",
+      "definition": "difficult to find, catch, or achieve",
+      "example": "Success remained elusive despite her efforts."
+    },
+    {
+      "word": "emigrate",
+      "definition": "to leave one's country to settle in another",
+      "example": "Many families emigrated to America in search of opportunity."
+    },
+    {
+      "word": "eminent",
+      "definition": "distinguished; prominent in a field",
+      "example": "She is an eminent scholar in linguistics."
+    },
+    {
+      "word": "empirical",
+      "definition": "based on observation or experience rather than theory",
+      "example": "The study provided empirical evidence for the hypothesis."
+    },
+    {
+      "word": "emulate",
+      "definition": "to imitate with effort to equal or surpass",
+      "example": "Young athletes often emulate their heroes."
+    },
+    {
+      "word": "encroach",
+      "definition": "to intrude gradually on another's territory or rights",
+      "example": "Development continued to encroach on the forest."
+    },
+    {
+      "word": "enervate",
+      "definition": "to weaken or drain of energy",
+      "example": "The heat enervated the hikers."
+    },
+    {
+      "word": "enfranchise",
+      "definition": "to grant voting rights or citizenship",
+      "example": "The movement sought to enfranchise all citizens."
+    },
+    {
+      "word": "engender",
+      "definition": "to cause or give rise to",
+      "example": "Respect engenders trust in relationships."
+    },
+    {
+      "word": "enigma",
+      "definition": "a mystery or puzzle",
+      "example": "Her sudden departure remained an enigma."
+    },
+    {
+      "word": "enormity",
+      "definition": "extreme wickedness; great size or scale",
+      "example": "The enormity of the crime shocked the community."
+    },
+    {
+      "word": "ephemeral",
+      "definition": "lasting for a very short time",
+      "example": "The ephemeral beauty of cherry blossoms is celebrated in Japan."
+    },
+    {
+      "word": "epigram",
+      "definition": "a brief, witty, or satirical saying",
+      "example": "Oscar Wilde was famous for his clever epigrams."
+    },
+    {
+      "word": "epitaph",
+      "definition": "an inscription on a tombstone",
+      "example": "The epitaph read 'Beloved husband and father.'"
+    },
+    {
+      "word": "epitome",
+      "definition": "a perfect example or embodiment",
+      "example": "She is the epitome of grace and elegance."
+    },
+    {
+      "word": "equanimity",
+      "definition": "mental calmness and composure",
+      "example": "He faced the crisis with remarkable equanimity."
+    },
+    {
+      "word": "equitable",
+      "definition": "fair and impartial",
+      "example": "They reached an equitable settlement."
+    },
+    {
+      "word": "equivocal",
+      "definition": "ambiguous; open to multiple interpretations",
+      "example": "His equivocal response left us uncertain."
+    },
+    {
+      "word": "esoteric",
+      "definition": "intended for or understood by a select few",
+      "example": "The professor's esoteric theories were difficult to grasp."
+    },
+    {
+      "word": "espouse",
+      "definition": "to adopt or support a cause or belief",
+      "example": "She espoused the principles of environmental conservation."
+    },
+    {
+      "word": "ethereal",
+      "definition": "extremely delicate; heavenly or spiritual",
+      "example": "The music had an ethereal quality."
+    },
+    {
+      "word": "euphemism",
+      "definition": "a mild expression substituted for one considered harsh",
+      "example": "'Passed away' is a euphemism for 'died.'"
+    },
+    {
+      "word": "evanescent",
+      "definition": "vanishing quickly; fleeting",
+      "example": "The evanescent morning mist disappeared with the sunrise."
+    },
+    {
+      "word": "exacerbate",
+      "definition": "to make worse or more severe",
+      "example": "His comments only exacerbated the situation."
+    },
+    {
+      "word": "exacting",
+      "definition": "demanding; requiring great care or precision",
+      "example": "The exacting standards left no room for error."
+    },
+    {
+      "word": "exalt",
+      "definition": "to praise highly; to elevate in rank or power",
+      "example": "The poem exalts the beauty of nature."
+    },
+    {
+      "word": "exasperate",
+      "definition": "to irritate intensely; to infuriate",
+      "example": "His constant interruptions exasperated the teacher."
+    },
+    {
+      "word": "exemplify",
+      "definition": "to serve as an example of",
+      "example": "Her work exemplifies excellence in the field."
+    },
+    {
+      "word": "exhort",
+      "definition": "to strongly encourage or urge",
+      "example": "The coach exhorted the team to give their best effort."
+    },
+    {
+      "word": "exigency",
+      "definition": "an urgent need or demand",
+      "example": "The exigency of the situation required immediate action."
+    },
+    {
+      "word": "exonerate",
+      "definition": "to absolve from blame; to clear of accusation",
+      "example": "New evidence exonerated the accused."
+    },
+    {
+      "word": "expatriate",
+      "definition": "to banish from one's native country; to emigrate",
+      "example": "Many artists expatriated to Paris in the 1920s."
+    },
+    {
+      "word": "expedient",
+      "definition": "practical and convenient though possibly improper",
+      "example": "He chose the expedient solution rather than the ethical one."
+    },
+    {
+      "word": "expedite",
+      "definition": "to speed up the progress of; to facilitate",
+      "example": "We need to expedite the approval process."
+    },
+    {
+      "word": "explicit",
+      "definition": "stated clearly and in detail",
+      "example": "The contract contains explicit terms."
+    },
+    {
+      "word": "extol",
+      "definition": "to praise enthusiastically",
+      "example": "Critics extolled the film's innovative cinematography."
+    },
+    {
+      "word": "extraneous",
+      "definition": "irrelevant or unrelated to the subject",
+      "example": "Please remove all extraneous information from the report."
+    },
+    {
+      "word": "extricate",
+      "definition": "to free from a difficult situation",
+      "example": "She tried to extricate herself from the awkward conversation."
+    },
+    {
+      "word": "exult",
+      "definition": "to rejoice greatly; to be jubilant",
+      "example": "The fans exulted when their team won the championship."
+    }
+  ],
+  "F": [
+    {
+      "word": "fabricate",
+      "definition": "to invent or make up; to construct",
+      "example": "He fabricated an excuse for being late."
+    },
+    {
+      "word": "facetious",
+      "definition": "treating serious issues with inappropriate humor",
+      "example": "His facetious remarks during the meeting were poorly received."
+    },
+    {
+      "word": "facile",
+      "definition": "superficially skillful; oversimplified",
+      "example": "Her facile explanation ignored the complexity of the issue."
+    },
+    {
+      "word": "faction",
+      "definition": "a small dissenting group within a larger organization",
+      "example": "A faction within the party opposed the new policy."
+    },
+    {
+      "word": "farcical",
+      "definition": "absurd or ridiculous",
+      "example": "The trial became farcical as witnesses contradicted themselves."
+    },
+    {
+      "word": "fastidious",
+      "definition": "very attentive to detail; difficult to please",
+      "example": "She was fastidious about cleanliness."
+    },
+    {
+      "word": "fatalist",
+      "definition": "one who believes all events are predetermined",
+      "example": "As a fatalist, he believed there was no point in worrying."
+    },
+    {
+      "word": "fatuous",
+      "definition": "foolish or silly, especially in a smug way",
+      "example": "His fatuous grin irritated everyone."
+    },
+    {
+      "word": "fecund",
+      "definition": "fertile; intellectually productive",
+      "example": "The fecund soil produced abundant crops."
+    },
+    {
+      "word": "felicity",
+      "definition": "intense happiness; skillful expression",
+      "example": "The wedding day was filled with felicity."
+    },
+    {
+      "word": "fervor",
+      "definition": "intense and passionate feeling",
+      "example": "She spoke with fervor about social justice."
+    },
+    {
+      "word": "fetter",
+      "definition": "to restrain or restrict",
+      "example": "Regulations can fetter innovation."
+    },
+    {
+      "word": "fidelity",
+      "definition": "faithfulness or loyalty",
+      "example": "He showed great fidelity to his principles."
+    },
+    {
+      "word": "finesse",
+      "definition": "skillful and subtle handling of a situation",
+      "example": "She handled the delicate negotiation with finesse."
+    },
+    {
+      "word": "flagrant",
+      "definition": "conspicuously or obviously offensive",
+      "example": "It was a flagrant violation of the rules."
+    },
+    {
+      "word": "flaunt",
+      "definition": "to display ostentatiously",
+      "example": "He liked to flaunt his wealth."
+    },
+    {
+      "word": "foible",
+      "definition": "a minor weakness or character flaw",
+      "example": "Everyone has their foibles."
+    },
+    {
+      "word": "foment",
+      "definition": "to instigate or stir up trouble",
+      "example": "The agitators tried to foment rebellion."
+    },
+    {
+      "word": "forbear",
+      "definition": "to refrain from; to be patient",
+      "example": "Please forbear from making judgments until you hear all the facts."
+    },
+    {
+      "word": "forgo",
+      "definition": "to go without; to abstain from",
+      "example": "She decided to forgo dessert."
+    },
+    {
+      "word": "forsake",
+      "definition": "to abandon or renounce",
+      "example": "He would never forsake his friends in their time of need."
+    },
+    {
+      "word": "fortuitous",
+      "definition": "happening by chance, especially fortunately",
+      "example": "Their meeting was entirely fortuitous."
+    },
+    {
+      "word": "founder",
+      "definition": "to fail completely; to sink",
+      "example": "The business began to founder during the recession."
+    },
+    {
+      "word": "frenetic",
+      "definition": "fast-paced and frantic",
+      "example": "The frenetic activity in the office continued all day."
+    },
+    {
+      "word": "frugal",
+      "definition": "economical; avoiding waste",
+      "example": "Her frugal habits allowed her to save money."
+    },
+    {
+      "word": "furtive",
+      "definition": "secretive and attempting to avoid notice",
+      "example": "He cast a furtive glance over his shoulder."
+    }
+  ],
+       {
+  "G": [
+    {
+      "word": "greater",
+      "definition": "of a larger size, amount, or degree than necessary or expected",
+      "example": "The effort required was greater than anticipated."
+    },
+    {
+      "word": "good",
+      "definition": "morally right, beneficial, or of high quality",
+      "example": "The outcome was good for everyone involved."
+    },
+    {
+      "word": "garrulous",
+      "definition": "excessively talkative, especially on trivial matters",
+      "example": "The garrulous neighbor talked for hours about nothing important."
+    },
+    {
+      "word": "genre",
+      "definition": "a category or type of artistic work with particular characteristics",
+      "example": "Science fiction is her favorite literary genre."
+    },
+    {
+      "word": "genteel",
+      "definition": "refined, polished, or aristocratic in manner; affecting refinement",
+      "example": "She maintained a genteel demeanor despite her humble origins."
+    },
+    {
+      "word": "gesticulate",
+      "definition": "to make expressive gestures while speaking",
+      "example": "The professor gesticulated wildly to emphasize his point."
+    },
+    {
+      "word": "glut",
+      "definition": "an excessive supply or overabundance",
+      "example": "There was a glut of produce at the market after the harvest."
+    },
+    {
+      "word": "grandiloquent",
+      "definition": "pompous or extravagant in language, using fancy words to sound impressive",
+      "example": "His grandiloquent speech failed to impress the audience."
+    },
+    {
+      "word": "grandiose",
+      "definition": "impressive or magnificent in scale; absurdly exaggerated",
+      "example": "The architect's grandiose plans were far too expensive."
+    },
+    {
+      "word": "gratuitous",
+      "definition": "uncalled for, unjustified, or unnecessary",
+      "example": "The movie contained gratuitous violence."
+    },
+    {
+      "word": "gravity",
+      "definition": "extreme seriousness or importance",
+      "example": "She spoke with gravity about the environmental crisis."
+    },
+    {
+      "word": "gregarious",
+      "definition": "sociable, fond of company",
+      "example": "Her gregarious nature made her popular at parties."
+    },
+    {
+      "word": "guile",
+      "definition": "cunning, deceitfulness, or craftiness",
+      "example": "He used guile to manipulate his opponents."
+    }
+  ],
+  "H": [
+    {
+      "word": "homologous",
+      "definition": "having similar qualities, structures, or features",
+      "example": "The homologous bones in human arms and bird wings show evolutionary relationships."
+    },
+    {
+      "word": "homology",
+      "definition": "similarity in structure or features; a feature that is similar",
+      "example": "The homology between species suggests a common ancestor."
+    },
+    {
+      "word": "hackneyed",
+      "definition": "trite, overused, lacking in freshness or originality",
+      "example": "The writer's hackneyed phrases made the story predictable."
+    },
+    {
+      "word": "hapless",
+      "definition": "unfortunate, unlucky",
+      "example": "The hapless tourist lost his wallet and missed his flight."
+    },
+    {
+      "word": "harbinger",
+      "definition": "a forerunner or signal of something to come",
+      "example": "The dark clouds were a harbinger of the storm."
+    },
+    {
+      "word": "hedonism",
+      "definition": "the pursuit of pleasure as a way of life or primary goal",
+      "example": "His hedonism led him to travel the world seeking new experiences."
+    },
+    {
+      "word": "hegemony",
+      "definition": "leadership or dominance, especially of one nation over others",
+      "example": "The country sought to establish hegemony in the region."
+    },
+    {
+      "word": "heresy",
+      "definition": "a belief that strongly opposes established religious or accepted beliefs",
+      "example": "His scientific theories were considered heresy by the church."
+    },
+    {
+      "word": "hermetic",
+      "definition": "impervious to external influence; airtight; completely sealed",
+      "example": "The hermetic society maintained its ancient traditions."
+    },
+    {
+      "word": "heyday",
+      "definition": "golden age, prime, or period of greatest success",
+      "example": "The 1920s were the heyday of jazz music."
+    },
+    {
+      "word": "hiatus",
+      "definition": "an interruption, gap, or break in continuity",
+      "example": "The band took a three-year hiatus before reuniting."
+    },
+    {
+      "word": "hierarchy",
+      "definition": "a system of ranking or pecking order",
+      "example": "The corporate hierarchy determined who made decisions."
+    },
+    {
+      "word": "histrionic",
+      "definition": "overly dramatic or theatrical",
+      "example": "Her histrionic reaction to the minor problem was exhausting."
+    },
+    {
+      "word": "homily",
+      "definition": "a sermon or moralizing lecture",
+      "example": "The priest delivered a homily on forgiveness."
+    },
+    {
+      "word": "homogenous",
+      "definition": "uniform, of the same kind or nature throughout",
+      "example": "The population was culturally homogenous."
+    },
+    {
+      "word": "husbandry",
+      "definition": "thrifty management of resources; farming or animal breeding",
+      "example": "Good husbandry helped them survive the difficult years."
+    },
+    {
+      "word": "hyperbole",
+      "definition": "deliberate exaggeration for emphasis or effect",
+      "example": "Saying 'I'm starving' is hyperbole when you're just hungry."
+    },
+    {
+      "word": "hypothetical",
+      "definition": "supposed or assumed but unproven; uncertain",
+      "example": "Let's consider a hypothetical scenario to test the theory."
+    }
+  ],
+  "I": [
+    {
+      "word": "illicitly",
+      "definition": "in an illegal or unauthorized manner",
+      "example": "The goods were illicitly imported without permission."
+    },
+    {
+      "word": "iconoclast",
+      "definition": "one who attacks or challenges popular beliefs or institutions",
+      "example": "As an iconoclast, she questioned traditional teaching methods."
+    },
+    {
+      "word": "ideology",
+      "definition": "a system of social or political ideas and ideals",
+      "example": "The party's ideology emphasized individual freedom."
+    },
+    {
+      "word": "idiosyncrasy",
+      "definition": "a peculiarity, eccentricity, or distinctive behavioral trait",
+      "example": "His idiosyncrasy was tapping his pencil while thinking."
+    },
+    {
+      "word": "ignominy",
+      "definition": "deep disgrace or dishonor",
+      "example": "He resigned in ignominy after the scandal."
+    },
+    {
+      "word": "illicit",
+      "definition": "illegal or forbidden by law or rules",
+      "example": "They were arrested for illicit drug trafficking."
+    },
+    {
+      "word": "imminent",
+      "definition": "just about to happen; impending",
+      "example": "The storm's arrival was imminent."
+    },
+    {
+      "word": "immutable",
+      "definition": "unchangeable, unable to be altered",
+      "example": "Physical laws appear to be immutable."
+    },
+    {
+      "word": "impeccable",
+      "definition": "flawless, without fault or error",
+      "example": "Her impeccable manners impressed everyone."
+    },
+    {
+      "word": "imperial",
+      "definition": "relating to an emperor or empire; majestic",
+      "example": "The imperial palace displayed magnificent architecture."
+    },
+    {
+      "word": "impetuous",
+      "definition": "impulsive, acting quickly without thought; impatient",
+      "example": "His impetuous decision led to problems later."
+    },
+    {
+      "word": "impugn",
+      "definition": "to attack or challenge the truth or integrity of something",
+      "example": "The lawyer sought to impugn the witness's credibility."
+    },
+    {
+      "word": "inane",
+      "definition": "silly, senseless, lacking substance",
+      "example": "The inane conversation bored her to tears."
+    },
+    {
+      "word": "incantation",
+      "definition": "a chant or spell recited as part of a ritual",
+      "example": "The wizard spoke an ancient incantation."
+    },
+    {
+      "word": "incense",
+      "definition": "to make very angry; to enrage",
+      "example": "The unfair decision incensed the protesters."
+    },
+    {
+      "word": "incessant",
+      "definition": "unceasing, continuing without interruption",
+      "example": "The incessant noise made it impossible to sleep."
+    },
+    {
+      "word": "incipient",
+      "definition": "beginning to emerge or develop",
+      "example": "The incipient rebellion was quickly suppressed."
+    },
+    {
+      "word": "incisive",
+      "definition": "penetrating, cutting right to the heart of the matter",
+      "example": "Her incisive analysis revealed the problem's core."
+    },
+    {
+      "word": "incorrigible",
+      "definition": "incapable of being reformed or corrected",
+      "example": "The incorrigible prankster continued his mischief."
+    },
+    {
+      "word": "indifferent",
+      "definition": "not caring one way or the other; apathetic",
+      "example": "She was indifferent to his attempts at flattery."
+    },
+    {
+      "word": "indigenous",
+      "definition": "native, originating naturally in a particular region",
+      "example": "Kangaroos are indigenous to Australia."
+    },
+    {
+      "word": "indigent",
+      "definition": "poor, needy, impoverished",
+      "example": "The program provides legal aid to indigent clients."
+    },
+    {
+      "word": "indignant",
+      "definition": "angry due to something perceived as unjust or unfair",
+      "example": "She was indignant at being falsely accused."
+    },
+    {
+      "word": "indolent",
+      "definition": "lazy, avoiding work or exertion",
+      "example": "His indolent attitude prevented career advancement."
+    },
+    {
+      "word": "indulgent",
+      "definition": "lenient, permissive, yielding to desire",
+      "example": "The indulgent parents rarely disciplined their children."
+    },
+    {
+      "word": "ineffable",
+      "definition": "incapable of being expressed or described in words",
+      "example": "The ineffable beauty of the sunset left them speechless."
+    },
+    {
+      "word": "inept",
+      "definition": "clumsy, incompetent, lacking skill",
+      "example": "His inept handling of the situation made things worse."
+    },
+    {
+      "word": "inert",
+      "definition": "inactive, lacking the ability to move or act",
+      "example": "The inert gas does not react with other elements."
+    },
+    {
+      "word": "inexorable",
+      "definition": "relentless, inevitable, unavoidable",
+      "example": "The inexorable march of time cannot be stopped."
+    },
+    {
+      "word": "ingenuous",
+      "definition": "frank, innocent, naive, showing childlike simplicity",
+      "example": "Her ingenuous smile revealed her honest nature."
+    },
+    {
+      "word": "injunction",
+      "definition": "a command or order, especially a court order",
+      "example": "The court issued an injunction to stop construction."
+    },
+    {
+      "word": "innate",
+      "definition": "existing since birth; inborn, natural",
+      "example": "She had an innate talent for music."
+    },
+    {
+      "word": "innocuous",
+      "definition": "harmless, not objectionable",
+      "example": "The joke seemed innocuous but offended some people."
+    },
+    {
+      "word": "inordinate",
+      "definition": "excessive, unreasonable, beyond normal limits",
+      "example": "He spent an inordinate amount of time on minor details."
+    },
+    {
+      "word": "insidious",
+      "definition": "treacherous, proceeding in a subtle way but with harmful effects",
+      "example": "The insidious disease showed no symptoms until it was advanced."
+    },
+    {
+      "word": "insinuate",
+      "definition": "to hint or suggest indirectly; to creep in gradually",
+      "example": "She insinuated that he was lying without saying it directly."
+    },
+    {
+      "word": "insipid",
+      "definition": "banal, dull, bland, lacking flavor or interest",
+      "example": "The insipid movie failed to hold anyone's attention."
+    },
+    {
+      "word": "insolent",
+      "definition": "arrogant, disrespectful, showing contempt",
+      "example": "The insolent student talked back to the teacher."
+    },
+    {
+      "word": "instigate",
+      "definition": "to foment, provoke, or stir up",
+      "example": "The activists sought to instigate reform."
+    },
+    {
+      "word": "insular",
+      "definition": "isolated, narrow-minded, like an island",
+      "example": "Their insular community resisted outside influences."
+    },
+    {
+      "word": "insurgent",
+      "definition": "a rebel or revolutionary fighting against authority",
+      "example": "The insurgents organized resistance to the regime."
+    },
+    {
+      "word": "intractable",
+      "definition": "uncontrollable, stubborn, difficult to manage",
+      "example": "The intractable problem defied all solutions."
+    },
+    {
+      "word": "intransigent",
+      "definition": "uncompromising, stubborn, refusing to moderate one's position",
+      "example": "Both sides were intransigent, making negotiation impossible."
+    },
+    {
+      "word": "introspective",
+      "definition": "tending to examine one's own thoughts and feelings",
+      "example": "The introspective artist explored his emotions in his work."
+    },
+    {
+      "word": "invective",
+      "definition": "insulting or abusive speech; harsh verbal attack",
+      "example": "The politician launched into invective against his opponents."
+    },
+    {
+      "word": "inveterate",
+      "definition": "habitual, deeply established, long-standing",
+      "example": "He was an inveterate gambler who couldn't stop."
+    },
+    {
+      "word": "irascible",
+      "definition": "easily angered, quick-tempered",
+      "example": "The irascible chef shouted at his staff constantly."
+    },
+    {
+      "word": "ironic",
+      "definition": "meaning the opposite of what is said; characterized by irony",
+      "example": "It's ironic that the fire station burned down."
+    },
+    {
+      "word": "irrevocable",
+      "definition": "irreversible, unable to be changed or undone",
+      "example": "Once signed, the contract was irrevocable."
+    },
+    {
+      "word": "literati",
+      "definition": "well-educated people interested in literature and intellectual or artistic matters",
+      "example": "The literati gathered to discuss the latest novel."
+    }
+  ],
+  {
+  "J": [
+    {
+      "word": "juxtapose",
+      "definition": "to place side by side, especially for comparison or contrast",
+      "example": "The museum juxtaposed modern art with classical paintings to highlight their differences."
+    }
+  ],
+  "K": [],
+  "L": [
+    {
+      "word": "labyrinth",
+      "definition": "a complex maze or intricate network of passages",
+      "example": "The ancient palace contained a labyrinth of underground tunnels."
+    },
+    {
+      "word": "laconic",
+      "definition": "using few words; concise to the point of seeming rude or mysterious",
+      "example": "His laconic response of 'maybe' left everyone confused about his intentions."
+    },
+    {
+      "word": "lament",
+      "definition": "to mourn or express grief and sorrow",
+      "example": "The poet lamented the loss of innocence in modern society."
+    },
+    {
+      "word": "lampoon",
+      "definition": "to publicly mock or ridicule through satire",
+      "example": "The comedian lampooned the politician's speaking style in his routine."
+    },
+    {
+      "word": "languish",
+      "definition": "to become weak or feeble; to suffer from neglect",
+      "example": "The prisoner languished in the dungeon for years without trial."
+    },
+    {
+      "word": "largess",
+      "definition": "generous giving of gifts or money; generosity",
+      "example": "The billionaire's largess funded scholarships for hundreds of students."
+    },
+    {
+      "word": "latent",
+      "definition": "present but hidden or dormant; not yet developed or manifest",
+      "example": "Her latent musical talent emerged after years of practice."
+    },
+    {
+      "word": "laud",
+      "definition": "to praise highly; to glorify",
+      "example": "Critics lauded the director's innovative approach to filmmaking."
+    },
+    {
+      "word": "lethargy",
+      "definition": "a state of sluggishness, inactivity, and apathy",
+      "example": "After the large meal, a feeling of lethargy made it hard to concentrate."
+    },
+    {
+      "word": "levity",
+      "definition": "lightness of manner or speech, especially when inappropriate; frivolity",
+      "example": "His levity during the serious meeting was not appreciated by the board."
+    },
+    {
+      "word": "libel",
+      "definition": "a published false statement that damages someone's reputation",
+      "example": "The newspaper was sued for libel after printing false accusations about the mayor."
+    },
+    {
+      "word": "loquacious",
+      "definition": "very talkative; inclined to talk excessively",
+      "example": "The loquacious taxi driver shared his life story during the entire ride."
+    },
+    {
+      "word": "lucid",
+      "definition": "clear and easy to understand; mentally sound and rational",
+      "example": "Despite his illness, he had lucid moments when he could communicate clearly."
+    },
+    {
+      "word": "lugubrious",
+      "definition": "exaggeratedly mournful or dismal",
+      "example": "The lugubrious music made the funeral even more sorrowful."
+    }
+  ],
+  "M": [
+    {
+      "word": "machination",
+      "definition": "a scheming or crafty action designed to achieve a sinister goal",
+      "example": "The villain's machinations to seize power were eventually uncovered."
+    },
+    {
+      "word": "magnanimous",
+      "definition": "generous and forgiving, especially toward a rival or less powerful person",
+      "example": "In a magnanimous gesture, the winner praised his opponent's skill."
+    },
+    {
+      "word": "magnate",
+      "definition": "a wealthy and influential person, especially in business or industry",
+      "example": "The oil magnate owned refineries across three continents."
+    },
+    {
+      "word": "malaise",
+      "definition": "a general feeling of discomfort, illness, or unease",
+      "example": "A sense of economic malaise spread through the country during the recession."
+    },
+    {
+      "word": "malfeasance",
+      "definition": "wrongdoing or misconduct, especially by a public official",
+      "example": "The mayor was charged with malfeasance for embezzling public funds."
+    },
+    {
+      "word": "malinger",
+      "definition": "to pretend to be ill in order to escape duty or work",
+      "example": "The soldier was accused of malingering to avoid combat duty."
+    },
+    {
+      "word": "malleable",
+      "definition": "easily shaped or molded; adaptable or impressionable",
+      "example": "Gold is malleable and can be hammered into thin sheets."
+    },
+    {
+      "word": "mandate",
+      "definition": "an official command or authorization to do something",
+      "example": "The election gave the president a clear mandate to reform healthcare."
+    },
+    {
+      "word": "manifest",
+      "definition": "clear or obvious to the eye or mind; to display or show plainly",
+      "example": "Her disappointment was manifest in her facial expression."
+    },
+    {
+      "word": "marshal",
+      "definition": "to arrange or assemble in order; to organize",
+      "example": "The lawyer marshaled all the evidence to support her case."
+    },
+    {
+      "word": "martial",
+      "definition": "relating to war or the military; warlike",
+      "example": "The nation was placed under martial law after the coup."
+    },
+    {
+      "word": "matriculate",
+      "definition": "to enroll as a student, especially at a college or university",
+      "example": "She matriculated at Harvard in the fall semester."
+    },
+    {
+      "word": "maudlin",
+      "definition": "self-pityingly or tearfully sentimental, often due to drunkenness",
+      "example": "After several drinks, he became maudlin and started crying about his childhood."
+    },
+    {
+      "word": "maverick",
+      "definition": "an independent-minded person who does not conform to the norm",
+      "example": "The maverick scientist pursued research that others deemed impossible."
+    },
+    {
+      "word": "maxim",
+      "definition": "a short statement expressing a general truth or rule of conduct",
+      "example": "The maxim 'honesty is the best policy' guided her decision-making."
+    },
+    {
+      "word": "mellifluous",
+      "definition": "sweet or musical; pleasant to hear",
+      "example": "The singer's mellifluous voice captivated the audience."
+    },
+    {
+      "word": "mendacious",
+      "definition": "lying; dishonest; untruthful",
+      "example": "The mendacious witness was caught in several contradictions."
+    },
+    {
+      "word": "mendicant",
+      "definition": "a beggar; someone who lives by begging",
+      "example": "Medieval mendicants relied on the charity of others for survival."
+    },
+    {
+      "word": "mercenary",
+      "definition": "a professional soldier hired to serve in a foreign army; motivated purely by money",
+      "example": "The kingdom hired mercenaries to bolster its small army."
+    },
+    {
+      "word": "milieu",
+      "definition": "the social environment or setting in which something occurs",
+      "example": "The artist thrived in the bohemian milieu of 1920s Paris."
+    },
+    {
+      "word": "minuscule",
+      "definition": "extremely small; tiny",
+      "example": "The difference in price was minuscule, only a few cents."
+    },
+    {
+      "word": "mollify",
+      "definition": "to appease, calm, or soothe someone's anger or anxiety",
+      "example": "He tried to mollify his angry customer with a full refund."
+    },
+    {
+      "word": "moribund",
+      "definition": "at the point of death; in terminal decline",
+      "example": "The moribund industry struggled to compete with modern technology."
+    },
+    {
+      "word": "morose",
+      "definition": "sullen, gloomy, and ill-tempered",
+      "example": "He became morose after receiving the rejection letter."
+    },
+    {
+      "word": "mortify",
+      "definition": "to cause someone to feel embarrassed or humiliated",
+      "example": "She was mortified when she tripped on stage in front of everyone."
+    },
+    {
+      "word": "mundane",
+      "definition": "ordinary; lacking interest or excitement; worldly rather than spiritual",
+      "example": "After the excitement of travel, she found her mundane office job unbearable."
+    },
+    {
+      "word": "munificent",
+      "definition": "extremely generous; lavish in giving",
+      "example": "The munificent donor gave millions to the hospital."
+    },
+    {
+      "word": "myopia",
+      "definition": "lack of foresight or intellectual insight; nearsightedness",
+      "example": "The company's myopia prevented it from adapting to market changes."
+    },
+    {
+      "word": "myriad",
+      "definition": "a countless or extremely great number of things",
+      "example": "The city offers myriad opportunities for entertainment and culture."
+    }
+  ],
+  {
+  "N": [
+    {
+      "word": "narcissism",
+      "definition": "excessive love of oneself or one's physical appearance",
+      "example": "His narcissism made him spend hours looking in the mirror."
+    },
+    {
+      "word": "nebulous",
+      "definition": "vague, hazy, indistinct, unclear",
+      "example": "The nebulous plan lacked specific details."
+    },
+    {
+      "word": "nefarious",
+      "definition": "evil, wicked, villainous",
+      "example": "The villain's nefarious plot was foiled by the hero."
+    },
+    {
+      "word": "neologism",
+      "definition": "a newly coined word or phrase, or new usage of an existing word",
+      "example": "The word 'podcast' is a neologism from the digital age."
+    },
+    {
+      "word": "nepotism",
+      "definition": "showing favoritism to friends or family in professional matters",
+      "example": "The CEO was accused of nepotism for hiring his unqualified nephew."
+    },
+    {
+      "word": "nihilism",
+      "definition": "belief that there are no values or morals in the universe; rejection of all religious and moral principles",
+      "example": "His nihilism led him to question the meaning of existence."
+    },
+    {
+      "word": "nominal",
+      "definition": "insignificant, in name only, very small",
+      "example": "They charged only a nominal fee for the service."
+    },
+    {
+      "word": "nostalgia",
+      "definition": "sentimental longing for the past",
+      "example": "She felt nostalgia when looking at old photographs."
+    },
+    {
+      "word": "notorious",
+      "definition": "famous for something bad; widely known in an unfavorable way",
+      "example": "The notorious criminal was finally captured."
+    },
+    {
+      "word": "novel",
+      "definition": "new, original, previously unknown",
+      "example": "The scientist proposed a novel approach to the problem."
+    },
+    {
+      "word": "noxious",
+      "definition": "harmful, poisonous, offensive",
+      "example": "The noxious fumes forced workers to evacuate."
+    },
+    {
+      "word": "nuance",
+      "definition": "a subtle difference in meaning, tone, or expression",
+      "example": "The translator captured every nuance of the original text."
+    }
+  ],
+  "O": [
+    {
+      "word": "obdurate",
+      "definition": "stubborn, unyielding, inflexible",
+      "example": "The obdurate negotiator refused to compromise."
+    },
+    {
+      "word": "obfuscate",
+      "definition": "to confuse, to make unclear or obscure",
+      "example": "The politician tried to obfuscate the issue with technical jargon."
+    },
+    {
+      "word": "oblique",
+      "definition": "indirect, slanting, at an angle, not straightforward",
+      "example": "She made only oblique references to the scandal."
+    },
+    {
+      "word": "oblivion",
+      "definition": "total forgetfulness, the state of being completely forgotten",
+      "example": "The once-famous actor faded into oblivion."
+    },
+    {
+      "word": "obscure",
+      "definition": "unknown, unclear, hard to understand",
+      "example": "The author referenced an obscure historical event."
+    },
+    {
+      "word": "obsequious",
+      "definition": "fawning, subservient, excessively obedient or attentive",
+      "example": "The obsequious waiter hovered over the celebrity's table."
+    },
+    {
+      "word": "obtuse",
+      "definition": "insensitive, dull, slow to understand",
+      "example": "He was being deliberately obtuse about the obvious problem."
+    },
+    {
+      "word": "officious",
+      "definition": "annoyingly eager to help or interfere; meddlesome",
+      "example": "The officious neighbor constantly gave unsolicited advice."
+    },
+    {
+      "word": "onerous",
+      "definition": "burdensome, oppressive, involving heavy obligations",
+      "example": "The onerous task took weeks to complete."
+    },
+    {
+      "word": "opaque",
+      "definition": "impossible to see through, not transparent; hard to understand",
+      "example": "The opaque glass prevented anyone from seeing inside."
+    },
+    {
+      "word": "opulent",
+      "definition": "luxurious, wealthy, lavish",
+      "example": "The opulent mansion featured marble floors and crystal chandeliers."
+    },
+    {
+      "word": "orthodox",
+      "definition": "conventional, traditional, following established beliefs",
+      "example": "His orthodox approach avoided any experimental methods."
+    },
+    {
+      "word": "ostensible",
+      "definition": "apparent, seeming, professed (but not necessarily true)",
+      "example": "The ostensible reason for his visit was business, but he came to see her."
+    },
+    {
+      "word": "ostentatious",
+      "definition": "excessively conspicuous, showy, designed to impress",
+      "example": "His ostentatious display of wealth annoyed his friends."
+    }
+  ],
+  "P": [
+    {
+      "word": "pacify",
+      "definition": "to calm someone down, to appease, to bring peace",
+      "example": "The mother tried to pacify the crying baby."
+    },
+    {
+      "word": "painstaking",
+      "definition": "extremely careful, meticulous, taking great pains",
+      "example": "The restoration required painstaking attention to detail."
+    },
+    {
+      "word": "palliate",
+      "definition": "to relieve without curing, to make less severe",
+      "example": "The medication helped palliate her symptoms."
+    },
+    {
+      "word": "paltry",
+      "definition": "insignificant, worthless, trivial",
+      "example": "They offered only a paltry sum for her valuable work."
+    },
+    {
+      "word": "panacea",
+      "definition": "something that cures all problems or diseases; cure-all",
+      "example": "Education is not a panacea for all social problems."
+    },
+    {
+      "word": "paradigm",
+      "definition": "a model or example, a typical pattern",
+      "example": "The study became a paradigm for future research."
+    },
+    {
+      "word": "paradox",
+      "definition": "a seemingly contradictory statement or phenomenon that may nonetheless be true",
+      "example": "It's a paradox that standing still in a moving vehicle makes you move forward."
+    },
+    {
+      "word": "parochial",
+      "definition": "narrow or confined in point of view, provincial",
+      "example": "His parochial attitudes prevented him from understanding other cultures."
+    },
+    {
+      "word": "parsimonious",
+      "definition": "stingy, excessively frugal",
+      "example": "The parsimonious millionaire refused to donate to charity."
+    },
+    {
+      "word": "partisan",
+      "definition": "a strong supporter of a particular person, party, or cause; biased",
+      "example": "The partisan crowd cheered only for their team."
+    },
+    {
+      "word": "patent",
+      "definition": "obvious, clear, conspicuous, readily visible",
+      "example": "His patent dishonesty was apparent to everyone."
+    },
+    {
+      "word": "paternal",
+      "definition": "fatherly, relating to or characteristic of a father",
+      "example": "He took a paternal interest in his young employee's career."
+    },
+    {
+      "word": "patriarch",
+      "definition": "male head of a family or tribe",
+      "example": "The patriarch gathered his descendants for the reunion."
+    },
+    {
+      "word": "patrician",
+      "definition": "a person of noble birth, aristocrat; having refined tastes",
+      "example": "She had the patrician elegance of old money."
+    },
+    {
+      "word": "patronize",
+      "definition": "to condescend to, to treat as an inferior",
+      "example": "Don't patronize me by explaining things I already know."
+    },
+    {
+      "word": "paucity",
+      "definition": "scarcity, shortage, small amount",
+      "example": "The paucity of evidence made prosecution difficult."
+    },
+    {
+      "word": "peccadillo",
+      "definition": "a minor offense or sin, a slight fault",
+      "example": "His occasional lateness was a mere peccadillo."
+    },
+    {
+      "word": "pedantic",
+      "definition": "overly concerned with minor details or rules; boringly scholarly",
+      "example": "The pedantic professor corrected every minor grammatical error."
+    },
+    {
+      "word": "pedestrian",
+      "definition": "ordinary, commonplace, dull, lacking imagination",
+      "example": "The movie's pedestrian plot failed to engage audiences."
+    },
+    {
+      "word": "pejorative",
+      "definition": "negative, disparaging, expressing contempt",
+      "example": "He used pejorative terms to describe his competitors."
+    },
+    {
+      "word": "penchant",
+      "definition": "a strong liking or inclination for something",
+      "example": "She had a penchant for collecting antique jewelry."
+    },
+    {
+      "word": "penitent",
+      "definition": "feeling guilty, contrite, remorseful",
+      "example": "The penitent thief confessed his crime."
+    },
+    {
+      "word": "pensive",
+      "definition": "deeply thoughtful, often with sadness or melancholy",
+      "example": "She sat by the window with a pensive expression."
+    },
+    {
+      "word": "peremptory",
+      "definition": "final, categorical, dictatorial, allowing no contradiction",
+      "example": "His peremptory tone made it clear he expected obedience."
+    },
+    {
+      "word": "perfidy",
+      "definition": "treachery, betrayal, breach of trust",
+      "example": "The spy's perfidy cost many lives."
+    },
+    {
+      "word": "perfunctory",
+      "definition": "done routinely without care or enthusiasm",
+      "example": "He gave the report only a perfunctory glance."
+    },
+    {
+      "word": "perjury",
+      "definition": "lying under oath in a court of law",
+      "example": "The witness was charged with perjury for false testimony."
+    },
+    {
+      "word": "pernicious",
+      "definition": "deadly, extremely harmful or destructive",
+      "example": "The pernicious influence of corruption spread throughout the organization."
+    },
+    {
+      "word": "perquisite",
+      "definition": "a perk, an extra benefit or privilege",
+      "example": "A company car was one of the perquisites of the position."
+    },
+    {
+      "word": "pertinent",
+      "definition": "relevant, applicable, related to the matter at hand",
+      "example": "Please include only pertinent information in your report."
+    },
+    {
+      "word": "perturb",
+      "definition": "to disturb greatly, to make anxious or uneasy",
+      "example": "The strange noises perturbed the household."
+    },
+    {
+      "word": "peruse",
+      "definition": "to read carefully and thoroughly",
+      "example": "She perused the contract before signing it."
+    },
+    {
+      "word": "pervade",
+      "definition": "to spread throughout, to be present everywhere",
+      "example": "A sense of gloom pervaded the abandoned house."
+    },
+    {
+      "word": "petulant",
+      "definition": "childishly sulky or bad-tempered, irritable",
+      "example": "The petulant child pouted when denied a toy."
+    },
+    {
+      "word": "philistine",
+      "definition": "a smugly ignorant person with no appreciation of intellectual or artistic values",
+      "example": "The philistine dismissed the painting as meaningless."
+    },
+    {
+      "word": "pious",
+      "definition": "devoutly religious, reverent, showing religious devotion",
+      "example": "The pious monk spent hours in prayer."
+    },
+    {
+      "word": "pivotal",
+      "definition": "crucial, of vital importance, serving as a turning point",
+      "example": "The election was a pivotal moment in the nation's history."
+    },
+    {
+      "word": "placate",
+      "definition": "to pacify, appease, to soothe or calm",
+      "example": "She tried to placate the angry customer with a refund."
+    },
+    {
+      "word": "plaintive",
+      "definition": "expressing sadness or sorrow, mournful",
+      "example": "The plaintive sound of the violin moved the audience to tears."
+    },
+    {
+      "word": "platitude",
+      "definition": "a dull or trite remark, an overused statement",
+      "example": "The speech was full of platitudes about hard work and dedication."
+    },
+    {
+      "word": "plebeian",
+      "definition": "common, vulgar, lower class, lacking refinement",
+      "example": "The aristocrat dismissed the entertainment as plebeian."
+    },
+    {
+      "word": "poignant",
+      "definition": "painfully emotional, extremely moving, sharp or pointed",
+      "example": "The poignant farewell scene left everyone in tears."
+    }
+  ],
+  "Q": [
+    {
+      "word": "qualify",
+      "definition": "to restrict, limit, or modify; to meet requirements",
+      "example": "She qualified her statement with several exceptions."
+    },
+    {
+      "word": "querulous",
+      "definition": "complaining, whining, habitually dissatisfied",
+      "example": "The querulous customer was never satisfied."
+    },
+    {
+      "word": "quixotic",
+      "definition": "romantic or idealistic to an impractical or foolish degree",
+      "example": "His quixotic quest for perfection was admirable but unrealistic."
+    }
+  ],
+  "R": [
+    {
+      "word": "respect",
+      "definition": "admiration or esteem for someone; to hold in high regard",
+      "example": "He earned the respect of his peers."
+    },
+    {
+      "word": "relationship",
+      "definition": "the connection between two people or things",
+      "example": "Their relationship grew stronger over time."
+    },
+    {
+      "word": "ramification",
+      "definition": "consequence, result, or implication",
+      "example": "The ramifications of the decision were far-reaching."
+    },
+    {
+      "word": "rancor",
+      "definition": "bitter, long-lasting ill will or resentment",
+      "example": "The rancor between the families lasted generations."
+    },
+    {
+      "word": "rapacious",
+      "definition": "greedy, grasping, predatory",
+      "example": "The rapacious corporation exploited its workers."
+    },
+    {
+      "word": "rebuke",
+      "definition": "to criticize sharply, to reprimand",
+      "example": "The teacher rebuked the students for misbehaving."
+    },
+    {
+      "word": "rebut",
+      "definition": "to contradict, to argue against",
+      "example": "The lawyer rebutted every point made by the opposition."
+    },
+    {
+      "word": "recalcitrant",
+      "definition": "stubbornly defiant of authority, difficult to manage",
+      "example": "The recalcitrant child refused to follow rules."
+    },
+    {
+      "word": "recant",
+      "definition": "to publicly take back and deny a previous statement",
+      "example": "Under pressure, he recanted his testimony."
+    },
+    {
+      "word": "reciprocal",
+      "definition": "mutual, shared, given or done in return",
+      "example": "Their reciprocal respect made collaboration easy."
+    },
+    {
+      "word": "reclusive",
+      "definition": "hermit-like, avoiding contact with others",
+      "example": "The reclusive author rarely appeared in public."
+    },
+    {
+      "word": "recondite",
+      "definition": "hard to understand, obscure, dealing with abstruse subjects",
+      "example": "The recondite theory was understood by few scholars."
+    },
+    {
+      "word": "recrimination",
+      "definition": "a bitter counter-accusation or the act of making it",
+      "example": "The meeting dissolved into mutual recriminations."
+    },
+    {
+      "word": "redolent",
+      "definition": "fragrant, strongly smelling; suggestive or reminiscent of",
+      "example": "The kitchen was redolent of fresh-baked bread."
+    },
+    {
+      "word": "redundant",
+      "definition": "excess, unnecessarily repetitive, superfluous",
+      "example": "The redundant phrase could be eliminated."
+    },
+    {
+      "word": "refute",
+      "definition": "to disprove, to prove wrong",
+      "example": "The scientist refuted the popular theory with new data."
+    },
+    {
+      "word": "reiterate",
+      "definition": "to say again, to repeat for emphasis",
+      "example": "The teacher reiterated the importance of homework."
+    },
+    {
+      "word": "relegate",
+      "definition": "to demote, banish, or assign to a lower position",
+      "example": "After the scandal, he was relegated to a minor role."
+    },
+    {
+      "word": "relentless",
+      "definition": "unstoppable, persistent, harsh",
+      "example": "The relentless storm continued for days."
+    },
+    {
+      "word": "relinquish",
+      "definition": "to stop doing, to surrender, to let go of",
+      "example": "He reluctantly relinquished control of the company."
+    },
+    {
+      "word": "remonstrate",
+      "definition": "to argue against, to protest or object",
+      "example": "They remonstrated against the unfair policy."
+    },
+    {
+      "word": "reparation",
+      "definition": "compensation, payment made to make amends",
+      "example": "The country demanded reparations for war damages."
+    },
+    {
+      "word": "repercussion",
+      "definition": "consequence, usually negative or unintended",
+      "example": "The repercussions of his decision were severe."
+    },
+    {
+      "word": "replenish",
+      "definition": "to fill again, to restore to former level",
+      "example": "We need to replenish our food supplies."
+    },
+    {
+      "word": "replete",
+      "definition": "completely filled, abundantly supplied",
+      "example": "The museum is replete with ancient artifacts."
+    },
+    {
+      "word": "reprehensible",
+      "definition": "worthy of blame or censure, morally wrong",
+      "example": "His reprehensible behavior shocked everyone."
+    },
+    {
+      "word": "reprisal",
+      "definition": "military action undertaken in revenge for another",
+      "example": "The attack was a reprisal for the earlier bombing."
+    },
+    {
+      "word": "reproach",
+      "definition": "to scold, usually in disappointment; to blame",
+      "example": "She reproached him for breaking his promise."
+    },
+    {
+      "word": "reprove",
+      "definition": "to criticize mildly, to express disapproval",
+      "example": "The principal reproved the student gently."
+    },
+    {
+      "word": "repudiate",
+      "definition": "to reject, to refuse to accept or acknowledge",
+      "example": "The government repudiated the treaty."
+    },
+    {
+      "word": "respite",
+      "definition": "a period of rest or relief from something difficult",
+      "example": "The ceasefire provided a brief respite from fighting."
+    },
+    {
+      "word": "reticent",
+      "definition": "quiet, reluctant to speak or reveal information",
+      "example": "She was reticent about her personal life."
+    },
+    {
+      "word": "revere",
+      "definition": "to respect highly, to honor or venerate",
+      "example": "The students revered their wise professor."
+    },
+    {
+      "word": "rhetoric",
+      "definition": "the art of using language persuasively; eloquent speech",
+      "example": "The politician's rhetoric swayed many voters."
+    },
+    {
+      "word": "rigorous",
+      "definition": "strict, thorough, demanding",
+      "example": "The rigorous training prepared them well."
+    },
+    {
+      "word": "robust",
+      "definition": "strong and healthy; vigorous",
+      "example": "He enjoyed robust health well into old age."
+    },
+    {
+      "word": "rogue",
+      "definition": "a scoundrel; criminally dishonest; operating outside normal rules",
+      "example": "The rogue trader caused massive losses."
+    },
+    {
+      "word": "rudimentary",
+      "definition": "basic, elementary, undeveloped",
+      "example": "She had only rudimentary knowledge of the subject."
+    },
+    {
+      "word": "rustic",
+      "definition": "rural, primitive, simple and unsophisticated",
+      "example": "The rustic cabin had no electricity."
+    }
+  ],
     };
 
     let learned = JSON.parse(localStorage.getItem('learned')) || [];
@@ -402,8 +3186,8 @@
               <div class="word-name">${w.word}</div>
               <div class="badge">✓ Learned</div>
             </div>
-            <div class="def">${w.def}</div>
-            <div class="example">"${w.ex}"</div>
+            <div class="def">${w.definition}</div>
+            <div class="example">"${w.example}"</div>
             <button class="btn" onclick="toggle('${w.word}')">
               ${isLearned ? 'Unmark' : 'Mark as learned'}
             </button>
